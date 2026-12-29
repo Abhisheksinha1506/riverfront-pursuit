@@ -8,6 +8,9 @@ Top-down driving combat along a city river: fight armed cars, rescue civilians a
 
 **Play it:** https://riverfront-pursuit.vercel.app
 
+
+![riverfront-pursuit Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Arcade driving combat** — throttle, brake, and steer a sports interceptor up a scrolling Chicago street grid while enemy cars close in from ahead.
