@@ -8,29 +8,7 @@ Top-down driving combat along a city river: fight armed cars, rescue civilians a
 
 **Play it:** https://riverfront-pursuit.vercel.app
 
-![riverfront-pursuit Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, sim.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["begin, street, mulberry32, newGame"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Three.js"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Riverfront Pursuit](docs/screenshot.jpg)
 
 ## Features
 
